@@ -10,8 +10,8 @@ Welcome to the hell_kichen wiki!
 # environment
 Many times we need a different environments for this reason we development a new feature , can i load dynamically. 
 For this reason create a new folder like environments with trhee files:
-*hellKichent.properties
-** kettle_log
-** kettle_pdi 
-*ln -s kettle.properties ./kettle/kettle.properties
-*jdbc.properties
+* *hellKichent.properties
+* ** kettle_log
+* ** kettle_pdi 
+* *ln -s kettle.properties ./kettle/kettle.properties
+* *jdbc.properties
